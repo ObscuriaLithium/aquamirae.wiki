@@ -14,7 +14,8 @@ A common fish that spawns in schools [Underwater][underwater]. <br>
 ### Maw
 A terrestrial aggressive fish-like creature that spawns at night on the [Surface][surface]. <br>
 `/summon aquamirae:maw`
-
+- Maw jumps at its target to deal damage.
+- Drops [Fins][fin]. Rarely drops Slimeball.
 ### Anglerfish
 
 ### Tortured Soul
@@ -31,4 +32,5 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 
+[fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#fin
 [sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#sharp-bones
