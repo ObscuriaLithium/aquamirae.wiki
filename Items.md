@@ -6,6 +6,14 @@
 
 ### Materials
 
+#### Fin
+
+#### Esca
+
+#### Anglers Fang
+
+#### Abyssal Amethyst
+
 ### Pouches
 
 ### Collectible Paintings
