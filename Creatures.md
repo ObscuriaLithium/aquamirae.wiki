@@ -9,13 +9,16 @@ An ambient creature that spawns at night on the [Surface][surface]. Prefers to s
 A common fish that spawns in schools [Underwater][underwater]. <br>
 `/summon aquamirae:spinefish`
 - [Anglerfish][anglerfish] do not attack Spinefishes due to their coloration resembling a fish skeleton.
+- Drops [Raw Spinefish][foods].
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
 A terrestrial aggressive fish-like creature that spawns at night on the [Surface][surface]. <br>
 `/summon aquamirae:maw`
 - Maw jumps at its target to deal damage.
-- Drops [Fins][fin]. Rarely drops Slimeball.
+- Drops [Fins][fin].
+- Rarely drops Slimeball.
+
 ### Anglerfish
 
 ### Tortured Soul
@@ -32,5 +35,6 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 
+[foods]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#foods
 [fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#fin
 [sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#sharp-bones
