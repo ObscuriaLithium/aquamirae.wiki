@@ -22,7 +22,7 @@ A huge space between the ice layer and the seabed. It has no special structures,
 ### Ship
 An ice-clad ship with pillagers and vindicators on board. <br>
 `/locate structure aquamirae:ship`
-- Killing the pillager in the captain's quarters will give you a [Shell Horn][shell_horn].
+- Killing the pillager in the captain's quarters will give you a [Shell Horn][shell_horn]. Also here is one of the logbooks.
 - In the hold, you can find several villagers locked in cells.
 - You can find [Dagger of Greed][dagger_of_greed] in chests with a small chance.
 
