@@ -1,5 +1,5 @@
 ### Golden Moth
-An ambient creature encountered at night in the [Ice Maze][ice_maze]. Prefers to spawn in ice arches. <br>
+An ambient creature encountered at night on the [Surface][surface]. Prefers to spawn in ice arches. <br>
 `/summon aquamirae:golden_moth`
 - Passive, does not react to damage.
 - Drops some gold nuggets/ingots.
@@ -12,7 +12,7 @@ A common fish found in schools in the [Underwater][underwater] part of the Ice M
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
-A terrestrial aggressive fish-like creature encountered at night in the [Ice Maze][ice_maze]. <br>
+A terrestrial aggressive fish-like creature encountered at night on the [Surface][surface]. <br>
 `/summon aquamirae:maw`
 
 ### Anglerfish
@@ -26,6 +26,7 @@ A terrestrial aggressive fish-like creature encountered at night in the [Ice Maz
 ### Ghost of Captain Cornelia
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
+[surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
 
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
