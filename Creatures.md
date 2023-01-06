@@ -6,7 +6,7 @@ An ambient creature encountered at night on the [Surface][surface]. Prefers to s
 - Can be caught in a vanilla Glass Bottle for further placement as a decoration.
 
 ### Spinefish
-A common fish found in schools in the [Underwater][underwater] part of the Ice Maze. <br>
+A common fish encountered in schools [Underwater][underwater]. <br>
 `/summon aquamirae:spinefish`
 - [Anglerfish][anglerfish] do not attack Spinefishes due to their coloration resembling a fish skeleton.
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
