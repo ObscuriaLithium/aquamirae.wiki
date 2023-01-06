@@ -1,0 +1,16 @@
+The Ice Maze is a massive cluster of structures that covers the surface of the Deep Frozen Ocean biome. The structures form an ice layer at sea level, separating the underwater part of the biome.
+
+***
+ 
+### Surface
+The surface of the biome contains many different sized structures, from decorative rocks and loot camps to large key buildings.
+- It's safe here during the day, but Maw spawns all over the place at night.
+- At night, Golden Moths can spawn here. They usually prefer ice arches.
+- The only plant you can find here is the Wisteria Niveis.
+
+### Underwater
+A huge space between the ice layer and the seabed. It has no special structures, however, only here can be found some plants and creatures.
+- The water will freeze you if you try to come down here without a Three-Bolt Armor.
+- Everywhere you can find Oxygelium and Elodea.
+- Spinefishes and Anglers spawn here at any time.
+- When an Anglerfish spawns, there is a 0.5% chance that the Mother of the Maze will spawn with it.
