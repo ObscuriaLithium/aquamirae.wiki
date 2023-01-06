@@ -4,8 +4,8 @@ The Ice Maze is a massive cluster of structures that covers the surface of the D
  
 ### Surface
 The surface of the biome contains many different sized structures, from decorative rocks and loot camps to large key buildings.
-- It's safe here during the day, but [Maw][maw] spawns all over the place at night.
-- At night, [Golden Moths][golden_moth] can spawn here. They usually prefer ice arches.
+- It's safe here during the day.
+- At night, many aggressive [Maws][maw] spawn here. Sometimes you can meet a [Tortured Soul][tortured_soul]. Also, sometimes [Golden Moths][golden_moth] fly in the ice arches.
 - The only plant you can find here is the Wisteria Niveis.
 
 ### Underwater
@@ -25,4 +25,5 @@ A huge space between the ice layer and the seabed. It has no special structures,
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 [maw]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#maw
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
+[tortured_soul]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#tortured-soul
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
