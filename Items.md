@@ -2,10 +2,6 @@
 
 ### Chakras
 
-### Foods
-
-- #### Raw Spinefish
-
 ### Scroll of the Dead Sea
 
 ### Pouches
