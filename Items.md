@@ -10,6 +10,6 @@
 
 ### Collectible Paintings
 
-### Ship Graveyard Echo
+### Echo of the Ship Graveyard
 
 ### Rune of the Storm
