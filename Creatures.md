@@ -12,7 +12,8 @@ A common fish found in schools in the [Underwater][underwater] part of the Ice M
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
-A terrestrial aggressive fish-like creature encountered at night in the [Ice Maze][ice_maze].
+A terrestrial aggressive fish-like creature encountered at night in the [Ice Maze][ice_maze]. <br>
+`/summon aquamirae:maw`
 
 ### Anglerfish
 
