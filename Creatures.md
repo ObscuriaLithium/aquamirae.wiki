@@ -9,7 +9,7 @@ An ambient creature that spawns at night on the [Surface][surface]. Prefers to s
 A common fish that spawns in schools [Underwater][underwater]. <br>
 `/summon aquamirae:spinefish`
 - [Anglerfish][anglerfish] do not attack Spinefishes due to their coloration resembling a fish skeleton.
-- Drops [Raw Spinefish][foods].
+- Drops [Raw Spinefish][raw_spinefish].
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
