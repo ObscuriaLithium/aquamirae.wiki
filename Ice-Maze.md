@@ -10,6 +10,7 @@ The surface of the biome contains many different sized structures, from decorati
 - It's safe here during the day.
 - At night, many aggressive [Maws][maw] spawn here. sometimes you can find wandering [Tortured Souls][tortured_soul] and [Golden Moths][golden_moth] flying in ice arches.
 - The only plant you can find here is the [Wisteria Niveis][wisteria_niveis].
+- If [Mother of the Maze][mother_of_the_maze] spawns nearby, you will see the following chat message: "You feel vibrations under the ice".
 
 ### Underwater
 A huge space between the ice layer and the seabed. It has no special structures, however, only here can be found some plants and creatures.
