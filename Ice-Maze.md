@@ -28,11 +28,13 @@ An ice-clad ship with pillagers and vindicators on board. <br>
 - The [Logbook][logbook] is located in the captain's cabin.
 
 ### Outpost
-Massive tower built from ship parts. There are many pillagers and vindicators inside.
+Massive tower built from ship parts. There are many pillagers and vindicators inside. <br>
+`/locate structure aquamirae:outpost`
 - Does not contain key items.
 - The [Logbook][logbook] is located in the bow of the ship
 
 ### Shelter
+The final and largest structure.
 
 [golden_moth]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#golden-moth
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
