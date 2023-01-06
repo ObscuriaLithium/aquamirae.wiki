@@ -1,18 +1,18 @@
 ### Golden Moth
-An ambient creature spawns at night on the [Surface][surface]. Prefers to spawn in ice arches. <br>
+An ambient creature that spawns at night on the [Surface][surface]. Prefers to spawn in ice arches. <br>
 `/summon aquamirae:golden_moth`
 - Passive, does not react to damage.
 - Drops some gold nuggets/ingots.
 - Can be caught in a vanilla Glass Bottle for further placement as a decoration.
 
 ### Spinefish
-A common fish spawns in schools [Underwater][underwater]. <br>
+A common fish that spawns in schools [Underwater][underwater]. <br>
 `/summon aquamirae:spinefish`
 - [Anglerfish][anglerfish] do not attack Spinefishes due to their coloration resembling a fish skeleton.
 - After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
-A terrestrial aggressive fish-like creature spawns at night on the [Surface][surface]. <br>
+A terrestrial aggressive fish-like creature that spawns at night on the [Surface][surface]. <br>
 `/summon aquamirae:maw`
 
 ### Anglerfish
