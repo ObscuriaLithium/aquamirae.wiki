@@ -6,7 +6,10 @@ An ambient creature found at night in an [Ice Maze][ice_maze]. Prefers to spawn 
 - Can be caught in a vanilla Glass Bottle for further placement as a decoration.
 
 ### Spinefish
-A common fish found in schools in the [Underwater][underwater] part of the Ice Maze.
+A common fish found in schools in the [Underwater][underwater] part of the Ice Maze. <br>
+`/summon aquamirae:spinefish`
+- [Anglerfish][anglerfish] do not attack Spinefishes due to their coloration resembling a fish skeleton.
+- After eating spinefish, you will get [Sharp Bones][sharp_bones].
 
 ### Maw
 
@@ -22,3 +25,7 @@ A common fish found in schools in the [Underwater][underwater] part of the Ice M
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
+
+[anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
+
+[sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#sharp-bones
