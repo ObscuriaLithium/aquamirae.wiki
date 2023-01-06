@@ -1,7 +1,3 @@
-### Equipments
-
-### Chakras
-
 ### Scroll of the Dead Sea
 
 ### Pouches
