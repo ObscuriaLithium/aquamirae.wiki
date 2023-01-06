@@ -20,7 +20,8 @@ A huge space between the ice layer and the seabed. It has no special structures,
 - When an [Anglerfish][anglerfish] spawns, there is a 0.5% chance that the [Mother of the Maze][mother_of_the_maze] will spawn with it.
 
 ### Ship
-An ice-clad ship with pillagers and vindicators on board.
+An ice-clad ship with pillagers and vindicators on board. <br>
+`/locate structure aquamirae:ship`
 - Killing the pillager in the captain's quarters will give you a [Shell Horn][shell_horn].
 
 ### Outpost
