@@ -36,5 +36,5 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#raw-spinefish
-[fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#fin
-[sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#sharp-bones
+[fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#fin
+[sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#sharp-bones
