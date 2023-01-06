@@ -1,3 +1,5 @@
+![Ice Maze](https://github.com/ObscuriaLithium/Home/blob/main/aquamirae/wiki/ice_maze.png)
+
 The Ice Maze is a massive cluster of structures that covers the surface of the Deep Frozen Ocean biome. The structures form an ice layer at sea level, separating the underwater part of the biome. <br>
 `/locate biome #aquamirae:ice_maze` <br>
 `/locate biome minecraft:deep_frozen_ocean`
