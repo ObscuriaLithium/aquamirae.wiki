@@ -17,3 +17,5 @@ An ambient creature found at night in an [Ice Maze][ice_maze]. Prefers to spawn 
 ### Mother of the Maze
 
 ### Ghost of Captain Cornelia
+
+[ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
