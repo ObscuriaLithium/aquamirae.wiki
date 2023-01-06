@@ -10,6 +10,8 @@
 
 ### Whisper of the Abyss
 
+### Dagger of Greed
+
 ### Poisoned Chakra
 
 ### Maze Rose
