@@ -14,3 +14,9 @@ A huge space between the ice layer and the seabed. It has no special structures,
 - Everywhere you can find Oxygelium and Elodea.
 - Spinefishes and Anglers spawn here at any time.
 - When an Anglerfish spawns, there is a 0.5% chance that the Mother of the Maze will spawn with it.
+
+### Ship
+
+### Outpost
+
+### Shelter
