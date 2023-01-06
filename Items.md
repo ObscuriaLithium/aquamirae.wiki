@@ -2,6 +2,8 @@
 
 ### Frozen Key
 
+### Logbooks
+
 ### Scroll of the Dead Sea
 
 ### Pouches
