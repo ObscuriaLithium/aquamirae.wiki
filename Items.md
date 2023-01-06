@@ -14,6 +14,9 @@
     Common crafting ingredient. Drops from [Anglerfishes][anglerfish].
 - #### Abyssal Amethyst
     Common crafting ingredient. Drops from [Mother of the Maze][mother_of_the_maze].
+
+### Scroll of the Dead Sea
+
 ### Pouches
 
 ### Collectible Paintings
