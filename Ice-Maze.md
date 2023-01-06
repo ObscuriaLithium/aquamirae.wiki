@@ -25,4 +25,4 @@ A huge space between the ice layer and the seabed. It has no special structures,
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 [maw]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#maw
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
-[mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother_of_the_maze
+[mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
