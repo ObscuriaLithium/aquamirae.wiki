@@ -24,6 +24,7 @@ An ice-clad ship with pillagers and vindicators on board. <br>
 `/locate structure aquamirae:ship`
 - Killing the pillager in the captain's quarters will give you a [Shell Horn][shell_horn].
 - In the hold, you can find several villagers locked in cells.
+- You can find [Dagger of Greed][dagger_of_greed] in chests with a small chance.
 
 ### Outpost
 
@@ -41,3 +42,5 @@ An ice-clad ship with pillagers and vindicators on board. <br>
 [elodea]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#elodea
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
+
+[dagger_of_greed]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#dagger-of-greed
