@@ -1,4 +1,4 @@
-### Golden Moths
+### Golden Moth
 
 ### Spinefish
 
