@@ -28,6 +28,9 @@ An ice-clad ship with pillagers and vindicators on board. <br>
 - The [Logbook][logbook] is located in the captain's cabin.
 
 ### Outpost
+Massive tower built from ship parts. There are many pillagers and vindicators inside.
+- Does not contain key items.
+- The [Logbook][logbook] is located in the bow of the ship
 
 ### Shelter
 
