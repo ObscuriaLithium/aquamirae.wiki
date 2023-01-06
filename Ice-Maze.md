@@ -5,7 +5,7 @@ The Ice Maze is a massive cluster of structures that covers the surface of the D
 ### Surface
 The surface of the biome contains many different sized structures, from decorative rocks and loot camps to large key buildings.
 - It's safe here during the day.
-- At night, many aggressive [Maws][maw] spawn here. Sometimes you can meet a [Tortured Soul][tortured_soul]. Also, sometimes [Golden Moths][golden_moth] fly in the ice arches.
+- At night, many aggressive [Maws][maw] spawn here. sometimes you can find wandering [Tortured Souls][tortured_soul] and [Golden Moths][golden_moth] flying in ice arches.
 - The only plant you can find here is the Wisteria Niveis.
 
 ### Underwater
