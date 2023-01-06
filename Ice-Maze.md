@@ -6,12 +6,12 @@ The Ice Maze is a massive cluster of structures that covers the surface of the D
 The surface of the biome contains many different sized structures, from decorative rocks and loot camps to large key buildings.
 - It's safe here during the day.
 - At night, many aggressive [Maws][maw] spawn here. sometimes you can find wandering [Tortured Souls][tortured_soul] and [Golden Moths][golden_moth] flying in ice arches.
-- The only plant you can find here is the Wisteria Niveis.
+- The only plant you can find here is the [Wisteria Niveis][wisteria_niveis].
 
 ### Underwater
 A huge space between the ice layer and the seabed. It has no special structures, however, only here can be found some plants and creatures.
 - The water will freeze you if you try to come down here without a Three-Bolt Armor.
-- Everywhere you can find Oxygelium and Elodea.
+- Everywhere you can find [Oxygelium][oxygelium] and [Elodea][elodea].
 - [Spinefishes][spinefish] and [Anglerfishes][anglerfish] spawn here at any time.
 - When an [Anglerfish][anglerfish] spawns, there is a 0.5% chance that the [Mother of the Maze][mother_of_the_maze] will spawn with it.
 
@@ -27,3 +27,7 @@ A huge space between the ice layer and the seabed. It has no special structures,
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 [tortured_soul]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#tortured-soul
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
+
+[wisteria_niveis]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#wisteria-niveis
+[oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#oxygelium
+[elodea]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#elodea
