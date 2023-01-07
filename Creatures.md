@@ -20,6 +20,9 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 - Rarely drops Slimeball.
 
 ### Anglerfish
+Aggressive creature that spawns [Underwater][underwater] at any time.
+- It is more common during the day, since at night it is more likely to be displaced by spawning [Maws][maw].
+- When spawned, it has a 0.5% chance to also spawn [Mother of the Maze][mother_of_the_maze] nearby.
 
 ### Tortured Soul
 
@@ -33,7 +36,9 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
 
+[maw]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#maw
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
+[mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
 
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#raw-spinefish
 [fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#fin
