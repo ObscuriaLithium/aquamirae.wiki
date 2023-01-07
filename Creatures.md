@@ -36,7 +36,7 @@ Creature that looks like an icy vindicator. Sometimes spawns on the [Surface][su
 ### Eel
 A large stationary mob that spawns in the [Shelter][shelter]. Has a large amount of health and is a mini boss. <br>
 `\summon aquamirae:eel`
-- [Echo of the Ship Graveyard][echo] is guaranteed to drop from an Eel
+- [Echo of the Ship Graveyard][echo] is guaranteed to drop from an Eel.
 - Eel periodically makes a series of 1-3 attacks if its target is close enough.
 - Eel heals based on damage dealt.
 - Eel can emit a powerful roar that knocks back the target.
