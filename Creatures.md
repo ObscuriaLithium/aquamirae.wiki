@@ -34,7 +34,7 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 ### Mother of the Maze
 
 ### Ghost of Captain Cornelia
-Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. <br>
+Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance] <br>
 `/summon aquamirae:captain_cornelia`
 - Upon spawning, gains the Levitation effect for a short time.
 - When Cornelia has Levitation effect, she causes all creatures in the area with less than 100 health to fly in an orbit around her.
@@ -42,6 +42,9 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. <br>
 - When health drops below 20%, Cornelia fully regenerates, gains Levitation effect, and summons three [Poisononed Chakras][poisoned_chakra]. This ability can only be used twice.
 - When health drops below 5%, Cornelia quickly regenerates health to 5-7%. She can't use this ability if she has a Weakness effect.
 - It is possible to finish off Cornelia without a potion of weakness, but for this you need to deal damage equal to 5% of her maximum health once. This can easily be dealt with by [Terrible Sword][terrible_sword].
+- Cornelia can pull the target towards her or make a dash towards the target herself. This usually happens when the distance between the Cornelia and its target increases.
+- Cornelia completely ignores ranged attack damage.
+- Cornelia's base damage is 1, but she takes bonus damage from wielding weapons. The bonus damage of her typical weapon is 14.
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
@@ -53,8 +56,12 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. <br>
 
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods#raw-spinefish
 
+[three_bolt_armor]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#three-bolt-armor
+
 [poisoned_chakra]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#poisoned-chakra
 [terrible_sword]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#terrible-sword
+[coral_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#coral-lance
+[sweet_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#sweet-lance
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
 
