@@ -28,6 +28,10 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 - Anglerfish can't move on land and falls on its side, but despite this it does not suffocate without water.
 
 ### Tortured Soul
+Creature that looks like an icy vindicator. Sometimes spawns on the [Surface][surface] at night. Spawns in large numbers in the [Shelter][shelter]. <br>
+`/summon aquamirae:tortured_soul`
+- When following a target, it can become invisible and increase its movement speed for a short time.
+- During invisibility, its attacks deal more damage and inflict Blindness effect.
 
 ### Eel
 
@@ -48,10 +52,10 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 - When fighting Cornelia, it is recommended to use a shield, as she can deal a lot of damage in a short time (for example, when she has Levitation effect).
 - Cornelia has a unique music theme and bossbar design.
 
-
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
+[shelter]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#shelter
 
 [maw]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#maw
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
