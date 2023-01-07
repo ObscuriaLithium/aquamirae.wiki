@@ -2,7 +2,7 @@
 The final treasure of Aquamirae. Among other valuables, it contains a [Rune of the Storm][rune] and an [Echo of the Ship Graveyard][echo].
 - Can only be opened with [Frozen Key][key].
 - Is unbreakable until you open it.
-- May contain [Dagger of Greed][dagger].
+- May contain [Dagger of Greed][dagger] and [Collectible Paintings][paintings].
 
 ### Collectible Paintings
 
@@ -15,3 +15,5 @@ The final treasure of Aquamirae. Among other valuables, it contains a [Rune of t
 [key]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#frozen-key
 
 [dagger]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#dagger-of-greed
+
+[paintings]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#colleclible-paintings
