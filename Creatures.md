@@ -54,7 +54,7 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. <br>
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods#raw-spinefish
 
 [poisoned_chakra]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#poisoned-chakra
-[terrible_sword]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#terrible_sword
+[terrible_sword]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#terrible-sword
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
 
