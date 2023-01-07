@@ -45,6 +45,7 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 - Cornelia can pull the target towards her or make a dash towards the target herself. This usually happens when the distance between the Cornelia and its target increases.
 - Cornelia completely ignores ranged attack damage.
 - Cornelia's base damage is 1, but she takes bonus damage from wielding weapons. The bonus damage of her typical weapon is 14.
+- When fighting Cornelia, it is recommended to use a shield, as she can deal a lot of damage in a short time (for example, when she has Levitation effect).
 - Cornelia has a unique music theme and bossbar design.
 
 
