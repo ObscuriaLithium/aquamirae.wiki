@@ -1,3 +1,7 @@
+Aquamirae equipment has some special mechanics. First, it implements Classes from the Obscure API. Class armor and weapons enhance each other, making it more efficient to use an item of the same class. Secondly, armor and weapons have unique abilities that can also be enhanced by class bonuses.
+
+***
+
 ### Terrible Armor
 First armor in mod. Has two special defensive abilities.
 
