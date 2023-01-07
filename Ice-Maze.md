@@ -37,6 +37,8 @@ Massive tower built from ship parts. There are many pillagers and vindicators in
 The final and largest structure. The shelter is located underground, but it can be reached through a long "well" located on the [Surface][surface]. <br>
 `/locate structure aquamirae:shelter`
 - It is the only place where the [Eel][eel] spawns. Each shelter has only one eel.
+- On the top floor, you can find an [Frozen Chest][frozen_chest].
+- The [Logbook][logbook] is in the room with the main entrance littered with barrels.
 
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 
@@ -54,5 +56,7 @@ The final and largest structure. The shelter is located underground, but it can 
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
 [logbook]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#logbooks
+
+[frozen_chest]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#frozen-chest
 
 [dagger_of_greed]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#dagger-of-greed
