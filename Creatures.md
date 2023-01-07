@@ -34,6 +34,7 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 ### Mother of the Maze
 
 ### Ghost of Captain Cornelia
+Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn].
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
@@ -43,6 +44,9 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
 
-[raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#raw-spinefish
+[raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Food#raw-spinefish
+
+[shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell_horn
+
 [fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#fin
 [sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#sharp-bones
