@@ -34,7 +34,7 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 ### Mother of the Maze
 
 ### Ghost of Captain Cornelia
-Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance] <br>
+Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance]. <br>
 `/summon aquamirae:captain_cornelia`
 - Upon spawning, gains the Levitation effect for a short time.
 - When Cornelia has Levitation effect, she causes all creatures in the area with less than 100 health to fly in an orbit around her.
