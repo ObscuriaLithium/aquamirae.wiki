@@ -34,7 +34,9 @@ Massive tower built from ship parts. There are many pillagers and vindicators in
 - The [Logbook][logbook] is located in the bow of the ship
 
 ### Shelter
-The final and largest structure.
+The final and largest structure. The shelter is located underground, but it can be reached through a long "well" located on the [Surface][surface].
+
+[surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 
 [golden_moth]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#golden-moth
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
