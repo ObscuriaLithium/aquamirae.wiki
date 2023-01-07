@@ -20,7 +20,8 @@ A terrestrial aggressive fish-like creature that spawns at night on the [Surface
 - Rarely drops Slimeball.
 
 ### Anglerfish
-Aggressive creature that spawns [Underwater][underwater] at any time.
+Aggressive creature that spawns [Underwater][underwater] at any time. <br>
+`/summon aquamirae:anglerfish`
 - It is more common during the day, since at night it is more likely to be displaced by spawning [Maws][maw].
 - When spawned, it has a 0.5% chance to also spawn [Mother of the Maze][mother_of_the_maze] nearby.
 - Can jump onto land when trying to attack you.
