@@ -20,7 +20,7 @@ A huge space between the ice layer and the seabed. It has no special structures,
 - When an [Anglerfish][anglerfish] spawns, there is a 0.5% chance that the [Mother of the Maze][mother_of_the_maze] will spawn with it.
 
 ### Ship
-An ice-clad ship with pillagers and vindicators on board. <br>
+An ice-clad ship with pillagers and vindicators on board. Located on the [Surface][surface]. <br>
 `/locate structure aquamirae:ship`
 - Killing the pillager in the captain's cabin will give you a [Shell Horn][shell_horn].
 - In the hold, you can find several villagers locked in cells.
@@ -28,7 +28,7 @@ An ice-clad ship with pillagers and vindicators on board. <br>
 - The [Logbook][logbook] is located in the captain's cabin.
 
 ### Outpost
-Massive tower built from ship parts. There are many pillagers and vindicators inside. <br>
+Massive tower built from ship parts. There are many pillagers and vindicators inside. Located on the [Surface][surface]. <br>
 `/locate structure aquamirae:outpost`
 - Does not contain key items.
 - The [Logbook][logbook] is located in the bow of the ship
