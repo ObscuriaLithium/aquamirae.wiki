@@ -34,7 +34,9 @@ Massive tower built from ship parts. There are many pillagers and vindicators in
 - The [Logbook][logbook] is located in the bow of the ship
 
 ### Shelter
-The final and largest structure. The shelter is located underground, but it can be reached through a long "well" located on the [Surface][surface].
+The final and largest structure. The shelter is located underground, but it can be reached through a long "well" located on the [Surface][surface]. <br>
+`/locate structure aquamirae:shelter`
+- It is the only place where the [Eel][eel] spawns. Each shelter has only one eel.
 
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 
@@ -43,6 +45,7 @@ The final and largest structure. The shelter is located underground, but it can 
 [maw]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#maw
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 [tortured_soul]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#tortured-soul
+[eel]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#eel
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
 
 [wisteria_niveis]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#wisteria-niveis
