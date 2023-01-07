@@ -34,7 +34,12 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 ### Mother of the Maze
 
 ### Ghost of Captain Cornelia
-Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn].
+Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. <br>
+`/summon aquamirae:captain_cornelia`
+- Upon spawning, gains the levitation effect for a short time.
+- When Cornelia has levitation effect, she causes all creatures in the area with less than 100 health to fly in an orbit around her.
+- Has no delay between attacks if close to the target or levitated.
+- When health drops below 20%, Cornelia fully regenerates, gains levitation, and summons three [Poisononed Chakras][poisoned_chakra]. This ability can only be used twice.
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
@@ -45,6 +50,8 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn].
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
 
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods#raw-spinefish
+
+[poisoned_chakra]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#poisoned-chakra
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
 
