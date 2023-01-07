@@ -16,4 +16,4 @@ The final treasure of Aquamirae. Among other valuables, it contains a [Rune of t
 
 [dagger]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#dagger-of-greed
 
-[paintings]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#colleclible-paintings
+[paintings]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#collectible-paintings
