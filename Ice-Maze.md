@@ -37,6 +37,8 @@ Massive tower built from ship parts. There are many pillagers and vindicators in
 The final and largest structure. The shelter is located underground, but it can be reached through a long "well" located on the [Surface][surface]. <br>
 `/locate structure aquamirae:shelter`
 - It is the only place where the [Eel][eel] spawns. Each shelter has only one eel.
+- Many [Tortured Souls][tortured_soul] roam near the shelter.
+- In addition to pillagers and vindicators, there is an Evoker inside.
 - On the top floor, you can find an [Frozen Chest][frozen_chest].
 - The [Logbook][logbook] is in the room with the main entrance littered with barrels.
 
