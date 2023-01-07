@@ -46,6 +46,7 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 - Cornelia completely ignores ranged attack damage.
 - Cornelia's base damage is 1, but she takes bonus damage from wielding weapons. The bonus damage of her typical weapon is 14.
 
+
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
