@@ -56,7 +56,7 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 
 [raw_spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods#raw-spinefish
 
-[three_bolt_armor]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#three-bolt-armor
+[three_bolt_armor]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Armor#three-bolt-armor
 
 [poisoned_chakra]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#poisoned-chakra
 [terrible_sword]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#terrible-sword
