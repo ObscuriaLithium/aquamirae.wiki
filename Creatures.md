@@ -35,10 +35,11 @@ Creature that looks like an icy vindicator. Sometimes spawns on the [Surface][su
 
 ### Eel
 A large stationary mob that spawns in the [Shelter][shelter]. Has a large amount of health and is a mini boss.
+- [Echo of the Ship Graveyard][echo] is guaranteed to drop from an Eel
 - Eel periodically makes a series of 1-3 attacks if its target is close enough.
 - Eel heals based on damage dealt.
 - Eel can emit a powerful roar that knocks back the target.
-- Eel can't be moved by pushing from an entity or liquid.
+- Eel can't be moved by pushing or liquid.
 - Eel can move by closing into the ground and climbing out in another place.
 
 ### Mother of the Maze
@@ -77,6 +78,7 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 [sweet_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#sweet-lance
 
 [shell_horn]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#shell-horn
+[echo]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#echo-of-the-ship-graveyard
 
 [fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#fin
 [sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#sharp-bones
