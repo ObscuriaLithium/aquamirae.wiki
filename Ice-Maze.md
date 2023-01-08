@@ -30,7 +30,7 @@ An ice-clad ship with pillagers and vindicators on board. Located on the [Surfac
 ### Outpost
 Massive tower built from ship parts. There are many pillagers and vindicators inside. Located on the [Surface][surface]. <br>
 `/locate structure aquamirae:outpost`
-- Does not contain key items.
+- Doesn't contain key items.
 - The [Logbook][logbook] is located in the bow of the ship
 
 ### Shelter
