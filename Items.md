@@ -16,6 +16,8 @@ Items with random loot. Contains armor pieces with unique base bonuses.
 
 ### Echo of the Ship Graveyard
 An item that personifies the essence of the [Ice Maze][ice_maze]. Can be used to repair most Aquamirae armor and weapons.
+- Has many sources. Mostly drops from strong mobs, and can also be the contents of chests in structures.
+- Holding the echo in your hands, you will hear the ambient of the [Ice Maze][ice_maze].
 
 ### Rune of the Storm
 
