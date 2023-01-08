@@ -10,7 +10,7 @@ Compound plant, often growing [Underwater][underwater]. Contains oxygen in its b
 - Buds are renewable.
 - Can be transplanted.
 - Can grow up to 10 blocks tall.
-- Used for crafting [Foods][foods] and [Three-Bolt Suit][suit].
+- Used for crafting [Foods][foods] and [Oxygen Tank][oxygen_tank].
 - There is a small chance that instead of the usual buds, a green-cyan bud will grow. Such buds drop experience instead of Underwater Breathing effect.
 
 ### Elodea
@@ -26,4 +26,4 @@ Single-block plant growing [Underwater][underwater].
 
 [foods]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods
 
-[suit]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Armor#three-bolt-armor
+[oxygen_tank]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#oxygen-tank
