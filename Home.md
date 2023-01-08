@@ -6,8 +6,6 @@ This repository does not contain technical information about mod elements. It is
 
 Aquamirae is an adventure mod based on the idea of ​​creating a biome that tells its story through ambient, structures and logbooks. This mod is directly connected to the main setting of the Obscuria Collection mods, and the events and characters that take place in it will still make themselves felt in other story mods.
 
-***
-
 ### World
 - [Ice Maze][ice_maze]
 - [Creatures][creatures]
