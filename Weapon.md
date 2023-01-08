@@ -45,9 +45,14 @@ WIP
 WIP
 
 ### Coral Lance
-The weapon carried by the [Ghost of Captain Cornelia][cornelia].
+The weapon carried by the [Ghost of Captain Cornelia][cornelia]. No one in the [Ice Maze][ice_maze] dares to argue with the owner of this weapon.
+- Doubles damage against all creatures in the [Ice Maze][ice_maze].
+- The ability only applies to the true creatures of the [Ice Maze][ice_maze]. It's not enough to just be in a biome.
+- Has a small drop chance from [Ghost of Captain Cornelia][cornelia].
 
 ### Sweet Lance
+
+[ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
