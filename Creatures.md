@@ -44,7 +44,8 @@ A large stationary mob that spawns in the [Shelter][shelter]. Has a large amount
 - Eel can move by closing into the ground and climbing out in another place.
 
 ### Mother of the Maze
-A massive stingray-like creature with a cluster of amethysts on its back. It is a mini-boss and can spawn [Underwater][underwater].
+A massive stingray-like creature with a cluster of amethysts on its back. It is a mini-boss and can spawn [Underwater][underwater]. <br>
+`/summon aquamirae:maze_mother`
 - When Mother spawns, all nearby players will receive the following chat message: *"You feel a vibrations under the ice..."*.
 - Mother will attempt to break the ice under its target with its amethyst growth.
 - Is a source of [Abyssal Amethyst][amethyst].
