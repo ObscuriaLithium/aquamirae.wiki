@@ -1,6 +1,6 @@
 ### Wisteria Niveis
 2 block size bushy plant, often growing on the [Surface][surface].
-- Used to craft Green Dye.
+- Used for crafting Green Dye.
 - May be transplanted.
 - Naturally generated instances additionally drop Sticks and Snowballs.
 
@@ -14,9 +14,15 @@ Compound plant, often growing [Underwater][underwater]. Contains oxygen in its b
 - There is a small chance that instead of the usual buds, a green-cyan bud will grow. Such buds drop experience instead of Underwater Breathing effect.
 
 ### Elodea
+Single-block plant growing [Underwater][underwater].
+- Usually grows near [Oxygelium][oxygelium].
+- Used for crafting Cyan Dye.
+- May be transplanted.
 
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
 [underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
+
+[oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#oxygelium
 
 [foods]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods
 
