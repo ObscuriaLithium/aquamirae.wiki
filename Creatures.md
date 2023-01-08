@@ -1,7 +1,7 @@
 ### Golden Moth
 An ambient creature that spawns at night on the [Surface][surface]. Prefers to spawn in ice arches. <br>
 `/summon aquamirae:golden_moth`
-- Passive, does not react to damage.
+- Passive, doesn't react to damage.
 - Drops some gold nuggets/ingots.
 - Can be caught in a vanilla Glass Bottle for further placement as a decoration.
 
@@ -25,7 +25,7 @@ Aggressive creature that spawns [Underwater][underwater] at any time. <br>
 - It is more common during the day, since at night it is more likely to be displaced by spawning [Maws][maw].
 - When spawned, it has a 0.5% chance to also spawn [Mother of the Maze][mother_of_the_maze] nearby.
 - Can jump onto land when trying to attack you.
-- Anglerfish can't move on land and falls on its side, but despite this it does not suffocate without water.
+- Anglerfish can't move on land and falls on its side, but despite this it doesn't suffocate without water.
 
 ### Tortured Soul
 Creature that looks like an icy vindicator. Sometimes spawns on the [Surface][surface] at night. Spawns in large numbers in the [Shelter][shelter]. <br>
@@ -49,7 +49,7 @@ A massive stingray-like creature with a cluster of amethysts on its back. It is 
 - When Mother spawns, all nearby players will receive the following chat message: *"You feel a vibrations under the ice..."*.
 - Mother will attempt to break the ice under its target with its amethyst growth.
 - Is a source of [Abyssal Amethyst][amethyst].
-- Mother does not register its own spawn. Instead, it has a 0.5% chance to spawn along with the [Anglerfish][anglerfish].
+- Mother doesn't register its own spawn. Instead, it has a 0.5% chance to spawn along with the [Anglerfish][anglerfish].
 
 ### Ghost of Captain Cornelia
 Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance]. <br>
