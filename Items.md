@@ -20,6 +20,9 @@ An item that personifies the essence of the [Ice Maze][ice_maze]. Can be used to
 - Holding the echo in your hands, you will hear the ambient of the [Ice Maze][ice_maze].
 
 ### Rune of the Storm
+The most valuable item in Aquamirae. Guaranteed to spawn in a [Frozen Chest][frozen_chest].
+- Can be inserted into any weapon and permanently increase its damage in cold biomes by 33%.
+
 
 [golden_moth]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#golden-moth
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
