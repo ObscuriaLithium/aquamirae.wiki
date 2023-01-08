@@ -7,7 +7,8 @@
 ### Oxygelium
 Compound plant, often growing [Underwater][underwater]. Contains oxygen in its buds.
 - Upon contact with a bud, you will get Underwater Breathing effect for a short time. The effect stacks.
-- Buds are renewable.
+- It isn't a renewable plant and won't grow taller when transplanted. You can make it taller yourself.
+- After consuming the buds, they will bloom again after a while.
 - Can be transplanted.
 - Can grow up to 10 blocks tall.
 - Used for crafting [Foods][foods] and [Oxygen Tank][oxygen_tank].
