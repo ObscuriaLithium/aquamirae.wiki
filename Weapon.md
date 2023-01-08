@@ -33,7 +33,7 @@ A weapon capable of significantly damaging targets with high armor.
 - Temporarily reduces the target's armor by a percentage per hit.
 
 ### Dagger of Greed
-Cursed weapons, striking violence...
+Cursed weapon, striking violence...
 - When attacking Villagers and Illagers, they will drop emeralds.
 - When attacking Villagers, there is a chance to get a Bad Omen effect.
 - Can't be repaired by any means, including enchantment.
@@ -51,8 +51,11 @@ The weapon carried by the [Ghost of Captain Cornelia][cornelia]. No one in the [
 - Has a small drop chance from [Ghost of Captain Cornelia][cornelia].
 
 ### Sweet Lance
+Festive weapon that replaces the [Coral Lance][coral_lance] in December-January.
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
+
+[coral_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapons#coral-lance
