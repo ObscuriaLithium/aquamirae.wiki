@@ -45,8 +45,9 @@ A large stationary mob that spawns in the [Shelter][shelter]. Has a large amount
 
 ### Mother of the Maze
 A massive stingray-like creature with a cluster of amethysts on its back. It is a mini-boss and can spawn [Underwater][underwater].
-- When a Mother spawns, all nearby players will receive the following chat message: *"you feel a vibration under the ice"*.
+- When a Mother spawns, all nearby players will receive the following chat message: *"You feel a vibrations under the ice..."*.
 - Mother will attempt to break the ice under its target with its amethyst growth.
+- Is a source of [Abyssal Amethyst][amethyst].
 
 ### Ghost of Captain Cornelia
 Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance]. <br>
@@ -86,3 +87,4 @@ Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is 
 
 [fin]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#fin
 [sharp_bones]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#sharp-bones
+[amethyst]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Materials#abyssal-amethyst
