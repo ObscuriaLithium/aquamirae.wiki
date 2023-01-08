@@ -33,10 +33,11 @@ A weapon capable of significantly damaging targets with high armor.
 - Temporarily reduces the target's armor by a percentage per hit.
 
 ### Dagger of Greed
-Cursed weapon, striking violence...
+Cursed weapon that inflicts violence...
 - When attacking Villagers and Illagers, they will drop emeralds.
 - When attacking Villagers, there is a chance to get a Bad Omen effect.
 - Can't be repaired by any means, including enchantment.
+- Doesn't have crafting recipe, can only be obtained from [Ice Maze][ice_maze] chests.
 
 ### Poisoned Chakra
 WIP
@@ -49,12 +50,14 @@ The weapon carried by the [Ghost of Captain Cornelia][cornelia]. No one in the [
 - Doubles damage against all creatures in the [Ice Maze][ice_maze].
 - The ability only applies to the true creatures of the [Ice Maze][ice_maze]. It's not enough to just be in a biome.
 - Has a small drop chance from [Ghost of Captain Cornelia][cornelia].
+- Doesn't have crafting recipe.
 
 ### Sweet Lance
 Festive weapon that replaces the [Coral Lance][coral_lance] in December-January.
 - This is a weapon that can be eaten.
 - Eating doesn't consume the item, but only reduces its durability.
 - Has a drop chance similar to [Coral Lance][coral_lance].
+- Doesn't have crafting recipe.
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 
