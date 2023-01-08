@@ -1,6 +1,6 @@
 ### Welcome to the Aquamirae Wiki!
 
-This repository doesn't contain technical information about mod elements. It is a design document that describes the concepts, their behavior and relationships.
+This repository doesn't contain technical information about mod elements. It's a design document that describes the concepts, their behavior and relationships.
 
 ***
 
