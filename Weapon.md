@@ -22,6 +22,7 @@ A simple weapon that poisons the target.
 
 ### Remnant's Saber
 A weapons made from [Spinefish][spinefish] remnants.
+- Deals double damage underwater.
 
 ### Divider
 
@@ -37,3 +38,4 @@ A weapons made from [Spinefish][spinefish] remnants.
 
 ### Sweet Lance
 
+[spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
