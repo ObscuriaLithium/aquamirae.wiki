@@ -15,4 +15,4 @@ Compound plant, often growing [Underwater][underwater]. Contains oxygen in its b
 ### Elodea
 
 [surface]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#surface
-[oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#oxygelium
+[underwater]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#underwater
