@@ -9,15 +9,19 @@ Thirdly, each type of armor has a half-set and a full-set ability. You can combi
 ***
 
 ### Terrible Sword
-A situational sword capable of dealing a lot of damage in one hit.
+A situational weapon capable of dealing a lot of damage in one hit.
 - Has high critical damage and critical chance.
-- Deal 1 damage to you, ignoring armor if the hit doesn't kill the target.
+- Deals 1 damage to you if the hit doesn't kill the target. Ignores armor.
 
 ### Fin Cutter
+The more you suffer, the worse revenge will be.
+- Increases damage from each missing heart container.
 
 ### Poisoned Blade
+A simple weapon that poisons the target.
 
 ### Remnant's Saber
+A weapons made from [Spinefish][spinefish] remnants.
 
 ### Divider
 
@@ -32,3 +36,4 @@ A situational sword capable of dealing a lot of damage in one hit.
 ### Coral Lance
 
 ### Sweet Lance
+
