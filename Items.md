@@ -6,6 +6,7 @@ An item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on th
 An item used to open a [Frozen Chest][frozen_chest]. Dropped by killing [Ghost of Captain Cornelia][cornelia].
 
 ### Logbooks
+Logbooks contain lore entries that explain the events taking place in the biome. There are 3 logbooks in total, located on the [Ship][ship], in the [Outpost][outpost] and in the [Shelter][shelter].
 
 ### Scroll of the Dead Sea
 
@@ -24,6 +25,8 @@ An item used to open a [Frozen Chest][frozen_chest]. Dropped by killing [Ghost o
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
 
 [ship]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#ship
+[outpost]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#outpost
+[shelter]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#shelter
 
 [frozen_chest]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#frozen-chest
 
