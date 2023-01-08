@@ -8,10 +8,17 @@ Common food that can be obtained from [Spinefish][spinefish].
 
 ### Sea Casserole
 Compound food that can be obtained through crafting.
+- Increases damage and reduces ability cooldowns.
 
 ### Sea Stew
+Compound food that can be obtained through crafting.
+- Increases damage and ability power.
 
 ### Poseidon's Breakfast
+Enhanced version of [Sea Stew][sea_stew].
+- Significantly increases ability power and reduces ability cooldowns.
+
+[sea_stew]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Foods#sea-stew
 
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 
