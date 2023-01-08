@@ -9,6 +9,9 @@ Thirdly, each type of armor has a half-set and a full-set ability. You can combi
 ***
 
 ### Terrible Sword
+A situational sword capable of dealing a lot of damage in one hit.
+- Has high critical damage and critical chance.
+- Deal 1 damage to you, ignoring armor if the hit doesn't kill the target.
 
 ### Fin Cutter
 
