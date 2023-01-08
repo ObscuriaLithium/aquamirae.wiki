@@ -52,10 +52,13 @@ The weapon carried by the [Ghost of Captain Cornelia][cornelia]. No one in the [
 
 ### Sweet Lance
 Festive weapon that replaces the [Coral Lance][coral_lance] in December-January.
+- This is a weapon that can be eaten.
+- Eating doesn't consume the item, but only reduces its durability.
+- Has a drop chance similar to [Coral Lance][coral_lance].
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
 
-[coral_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapons#coral-lance
+[coral_lance]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#coral-lance
