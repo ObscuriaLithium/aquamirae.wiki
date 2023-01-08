@@ -1,4 +1,5 @@
 ### Shell Horn
+Item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on the [Ship][ship].
 
 ### Frozen Key
 
@@ -18,6 +19,9 @@
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 [tortured_soul]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#tortured-soul
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
+[cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
+
+[ship]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#ship
 
 [wisteria_niveis]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#wisteria-niveis
 [oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#oxygelium
