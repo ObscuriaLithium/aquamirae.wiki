@@ -9,10 +9,13 @@ An item used to open a [Frozen Chest][frozen_chest]. Dropped by killing [Ghost o
 Logbooks contain lore entries that explain the events taking place in the biome. There are 3 logbooks in total, located on the [Ship][ship], in the [Outpost][outpost] and in the [Shelter][shelter].
 
 ### Scroll of the Dead Sea
+An item with a random effect that can either reward you with a powerful buff or a valuable item, or cause trouble or kill you.
 
 ### Pouches
+Items with random loot. Contains armor pieces with unique base bonuses.
 
 ### Echo of the Ship Graveyard
+An item that personifies the essence of the [Ice Maze][ice_maze]. Can be used to repair most Aquamirae armor and weapons.
 
 ### Rune of the Storm
 
@@ -24,6 +27,7 @@ Logbooks contain lore entries that explain the events taking place in the biome.
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
 
+[ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [ship]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#ship
 [outpost]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#outpost
 [shelter]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#shelter
