@@ -14,7 +14,7 @@ The surface of the biome contains many different sized structures, from decorati
 
 ### Underwater
 A huge space between the ice layer and the seabed. It has no special structures, however, only here can be found some plants and creatures.
-- The water will freeze you if you try to come down here without a Three-Bolt Armor.
+- The water will freeze you if you try to come down here without a [Three-Bolt Armor][three_bolt_armor].
 - Everywhere you can find [Oxygelium][oxygelium] and [Elodea][elodea].
 - [Spinefishes][spinefish] and [Anglerfishes][anglerfish] spawn here at any time.
 - When an [Anglerfish][anglerfish] spawns, there is a 0.5% chance that the [Mother of the Maze][mother_of_the_maze] will spawn with it.
@@ -60,5 +60,7 @@ The final and largest structure. The shelter is located underground, but it can 
 [logbook]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Items#logbooks
 
 [frozen_chest]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#frozen-chest
+
+[three_bolt_armor]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Armor#three-bolt-armor
 
 [dagger_of_greed]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Weapon#dagger-of-greed
