@@ -3,6 +3,7 @@ Item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on the [
 - Will only work if the following conditions are met: there is water nearby that has access to the surface and belongs to the biome from the *#aquamirae:ice_maze* tag.
 
 ### Frozen Key
+An item used to open a [Frozen Chest][frozen_chest]. Dropped by killing [Ghost of Captain Cornelia][cornelia].
 
 ### Logbooks
 
@@ -23,6 +24,8 @@ Item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on the [
 [cornelia]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#ghost-of-captain-cornelia
 
 [ship]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze#ship
+
+[frozen_chest]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Blocks#frozen-chest
 
 [wisteria_niveis]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#wisteria-niveis
 [oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#oxygelium
