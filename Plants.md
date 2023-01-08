@@ -12,6 +12,7 @@ Compound plant, often growing [Underwater][underwater]. Contains oxygen in its b
 - Can grow up to 10 blocks tall.
 - Used for crafting [Foods][foods] and [Oxygen Tank][oxygen_tank].
 - There is a small chance that instead of the usual buds, a green-cyan bud will grow. Such buds drop experience instead of Underwater Breathing effect.
+- Excessive consumption of buds can cause nausea and auditory hallucinations.
 
 ### Elodea
 Single-block plant growing [Underwater][underwater].
