@@ -44,6 +44,9 @@ A large stationary mob that spawns in the [Shelter][shelter]. Has a large amount
 - Eel can move by closing into the ground and climbing out in another place.
 
 ### Mother of the Maze
+A massive stingray-like creature with a cluster of amethysts on its back. It is a mini-boss and can spawn [Underwater][underwater].
+- When a Mother spawns, all nearby players will receive the following chat message: *"you feel a vibration under the ice"*.
+- Mother will attempt to break the ice under its target with its amethyst growth.
 
 ### Ghost of Captain Cornelia
 Aquamirae main boss. Can be summoned with [Shell Horn][shell_horn]. Cornelia is the only source of [Three-Bolt Helmet][three_bolt_armor], [Coral Lance][coral_lance] and [Sweet Lance][sweet_lance]. <br>
