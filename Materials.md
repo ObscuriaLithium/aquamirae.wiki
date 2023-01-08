@@ -9,6 +9,10 @@ Common crafting ingredient. Drops from [Anglerfishes][anglerfish].
 
 ### Sharp Bones
 
+### Oxygen Tank
+An item used to craft a [Three-Bolt Suit][suit].
+
+
 ### Abyssal Amethyst
 Common crafting ingredient. Drops from [Mother of the Maze][mother_of_the_maze].
 
@@ -18,6 +22,8 @@ Common crafting ingredient. Drops from [Mother of the Maze][mother_of_the_maze].
 [anglerfish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#anglerfish
 [tortured_soul]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#tortured-soul
 [mother_of_the_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#mother-of-the-maze
+
+[suit]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Armor#three-bolt-armor
 
 [wisteria_niveis]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#wisteria-niveis
 [oxygelium]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Plants#oxygelium
