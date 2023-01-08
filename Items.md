@@ -1,5 +1,5 @@
 ### Shell Horn
-Item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on the [Ship][ship].
+An item used to summon [Ghost of Captain Cornelia][cornelia]. Can be found on the [Ship][ship].
 - Will only work if the following conditions are met: there is water nearby that has access to the surface and belongs to the biome from the *#aquamirae:ice_maze* tag.
 
 ### Frozen Key
