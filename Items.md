@@ -22,7 +22,7 @@ An item that personifies the essence of the [Ice Maze][ice_maze]. Can be used to
 ### Rune of the Storm
 The most valuable item in Aquamirae. Guaranteed to spawn in a [Frozen Chest][frozen_chest].
 - Can be inserted into any weapon and permanently increase its damage in cold biomes by 33%.
-
+- *Runes from various mods can be used to access the final dimension of the Obscuria Collection in the future.*
 
 [golden_moth]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#golden-moth
 [spinefish]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures#spinefish
