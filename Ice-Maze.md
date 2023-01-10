@@ -22,7 +22,7 @@ A huge space between the ice layer and the seabed. It has no special structures,
 ### Ship
 An ice-clad ship with pillagers and vindicators on board. Located on the [Surface][surface]. <br>
 `/locate structure aquamirae:ship`
-- Killing the pillager in the captain's cabin will give you a [Shell Horn][shell_horn].
+- Killing the pillager in the captain's cabin will give you a [Shell Horn][shell_horn]. The item is in the mob's loot table and is not visible in the hands.
 - In the hold, you can find several villagers locked in cells.
 - You can find [Dagger of Greed][dagger_of_greed] in chests with a small chance.
 - The [Logbook][logbook] is located in the captain's cabin.
