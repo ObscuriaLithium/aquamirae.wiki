@@ -6,6 +6,8 @@ This repository doesn't contain technical information about mod elements. It's a
 
 Aquamirae is an adventure mod based on the idea of ​​creating a biome that tells its story through ambient, structures and logbooks. This mod is directly connected to the main setting of the Obscuria Collection.
 
+[Version History][versions]
+
 ### World
 - [Ice Maze][ice_maze]
 - [Creatures][creatures]
@@ -18,6 +20,8 @@ Aquamirae is an adventure mod based on the idea of ​​creating a biome that t
 - [Foods][foods]
 - [Armor][armor]
 - [Weapon][weapon]
+
+[versions]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Version-History
 
 [ice_maze]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Ice-Maze
 [creatures]: https://github.com/ObscuriaLithium/Aquamirae/wiki/Creatures
