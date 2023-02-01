@@ -1,6 +1,8 @@
 ## Patch 5.6
 - The temperature of the Deep Frozen Ocean has been changed. Now it's snowing.
 - Added config option for Cornelia's ability to spin targets around her.
+- **Added Spanish, Polish, Portuguese and Turkish translations.**
+- Simplified translation format.
 
 ## Patch 5.5
 - Added missing blank.nbt structure.
