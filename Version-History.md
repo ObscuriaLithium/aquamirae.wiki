@@ -17,6 +17,7 @@
 ## Patch 5.4
 - getPosition(float) methods replaced with position().
 - Mixins priority changes.
+- Cornelia's cleave attack now deals area damage.
 - New VFX for Cornelia and Eel.
 - Added missing items tags.
 - **Added Korean and Simplified Chinese translations.**
