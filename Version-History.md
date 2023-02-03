@@ -1,3 +1,8 @@
+## Patch 5.7
+- Fixed an issue where Cornelia wouldn't turn towards her target while levitating.
+- Added Death animation for Cornelia.
+- Added Idle-Levitation animation for Cornelia.
+
 ## Patch 5.6
 - The temperature of the Deep Frozen Ocean has been changed. Now it's snowing.
 - Added config option for Cornelia's ability to spin targets around her.
