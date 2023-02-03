@@ -1,5 +1,5 @@
 ## Patch 5.7
-- **The animation library has been completely rewritten.Added support for multiple uses of animation presets, death animations, toggling idle/movement animations and controlling animations with commands.**
+- **The animation library has been completely rewritten. Added support for multiple uses of animation presets, death animations, toggling idle/movement animations and controlling animations with commands.**
 - Fixed an issue where Cornelia wouldn't turn towards her target while levitating.
 - Added Death animation for Cornelia.
 - Added Idle-Levitation animation for Cornelia.
