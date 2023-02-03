@@ -2,6 +2,7 @@
 - Fixed an issue where Cornelia wouldn't turn towards her target while levitating.
 - Added Death animation for Cornelia.
 - Added Idle-Levitation animation for Cornelia.
+- Eel Roar now knocks back all nearby creatures, not just the target.
 
 ## Patch 5.6
 - The temperature of the Deep Frozen Ocean has been changed. Now it's snowing.
