@@ -1,6 +1,7 @@
 ## Patch 5.7
 - **The animation library has been completely rewritten. Added support for multiple uses of animation presets, different interpolation methods, death animations, toggling idle/movement animations and controlling animations with commands.**
-- Fixed an issue where Cornelia wouldn't turn towards her target while levitating.
+- Fixed a bug where animation keyframes did not have a smooth transition with some shaders.
+- Fixed a bug where Cornelia wouldn't turn towards her target while levitating.
 - Added Death animation for Cornelia.
 - Added Idle-Levitation animation for Cornelia.
 - Eel Roar now knocks back all nearby creatures, not just the target.
