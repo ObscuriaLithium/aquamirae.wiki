@@ -7,6 +7,7 @@
 - **Added maps with Ship, Outpost and Shelter locations.**
 - Treasure Pouch now has a 10% chance to generate a map pointing to the nearest ship or outpost.
 - Cornelia is guaranteed to drop a map pointing to the nearest Shelter.
+- To apply the Rune, you now need to hover it at an item in your inventory and right-click.
 
 #### Mobs
 - Fixed a bug where Cornelia wouldn't turn towards her target while levitating.
