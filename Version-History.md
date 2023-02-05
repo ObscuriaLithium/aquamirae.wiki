@@ -1,6 +1,14 @@
-## Patch 5.7
+## Upcoming Update 6
+#### General
 - **The animation library has been completely rewritten. Added support for multiple uses of animation presets, different interpolation methods, death animations, toggling idle/movement animations and controlling animations with commands.**
 - Fixed a bug where animation keyframes didn't have a smooth transition with some shaders.
+
+#### Gameplay
+- **Added maps with Ship, Outpost and Shelter locations.**
+- Treasure Pouch now has a 10% chance to generate a map pointing to the nearest ship or outpost.
+- Cornelia is guaranteed to drop a map pointing to the nearest Shelter.
+
+#### Mobs
 - Fixed a bug where Cornelia wouldn't turn towards her target while levitating.
 - Added Death animation for Cornelia.
 - Added Idle-Levitation animation for Cornelia.
