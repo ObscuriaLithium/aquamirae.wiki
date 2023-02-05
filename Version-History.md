@@ -1,4 +1,4 @@
-## Upcoming Update 6
+## Update 6 (WIP)
 #### General
 - **The animation library has been completely rewritten. Added support for multiple uses of animation presets, different interpolation methods, death animations, toggling idle/movement animations and controlling animations with commands.**
 - Fixed a bug where animation keyframes didn't have a smooth transition with some shaders.
