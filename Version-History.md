@@ -2,6 +2,7 @@
 #### General
 - **The animation library has been completely rewritten. Added support for multiple uses of animation presets, different interpolation methods, death animations, toggling idle/movement animations and controlling animations with commands.**
 - Fixed a bug where animation keyframes didn't have a smooth transition with some shaders.
+- Some code structure improvements.
 
 #### Gameplay
 - **Added maps with Ship, Outpost and Shelter locations.**
