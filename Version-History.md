@@ -1,4 +1,4 @@
-## Update 6 (WIP)
+## Update 6
 #### General
 - **Animation library improvements.**
 - Fixed a bug where animation keyframes didn't have a smooth transition with some shaders.
