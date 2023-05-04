@@ -4,6 +4,7 @@
 - Fixed a bug where animation keyframes didn't have a smooth transition with some shaders.
 - Added Death animations for Cornelia, Maw and Eel.
 - Some code structure improvements.
+- Added In-Game Settings Screen
 
 #### Captain Cornelia
 - **Cornelia can now switch weapons mid-combat, gaining different passive attack effects. She analyzes the enemy and tries to choose the most effective weapon.**
